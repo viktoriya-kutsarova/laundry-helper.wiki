@@ -1,0 +1,1 @@
+[Laundry Symbols](https://laundrapp.com/guides/laundry-symbols/)
